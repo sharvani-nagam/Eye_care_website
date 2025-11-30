@@ -1,3 +1,60 @@
 @import "tailwindcss/base";
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
+
+:root{
+  --eyegreen: #1f6f54;
+  --mint: #e8f5ef;
+}
+
+html,body,#root{height:100%}
+body{
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--mint) 0%, #ffffff 40%);
+  color: #0b1220;
+}
+
+/* site chrome */
+.card{
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 12px 36px rgba(2,6,23,0.06);
+  border: 1px solid rgba(31,111,84,0.06);
+}
+
+/* green highlight for selected letter */
+.letter-box{
+  border-radius: 14px;
+  padding: 20px 26px;
+  border: 6px solid rgba(31,111,84,0.08);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:72px;
+  min-height:72px;
+  margin:0 14px;
+}
+.letter-box.target{
+  box-shadow: 0 6px 20px rgba(31,111,84,0.12);
+  outline: 4px solid rgba(31,111,84,0.14);
+}
+.letter-box.highlight{
+  background: linear-gradient(180deg, rgba(31,111,84,0.06), rgba(31,111,84,0.02));
+  transform: translateY(-6px);
+}
+.letter{
+  font-weight:800;
+  color: var(--eyegreen);
+  letter-spacing: 4px;
+}
+
+/* hover progress indicator */
+.hover-progress{
+  position: absolute;
+  left:0; right:0; bottom:0;
+  height:4px;
+  background: linear-gradient(90deg, rgba(31,111,84,1), rgba(31,111,84,0.3));
+  border-bottom-left-radius:10px;
+  border-bottom-right-radius:10px;
+}
